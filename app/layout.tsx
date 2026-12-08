@@ -4,7 +4,7 @@ import { Appshell } from "@/components/navigation";
 
 export const metadata: Metadata = {
   title: "Persona — a space to learn and grow",
-  description: "An educational social project for learning Next.js.",
+  description: "An educational social project for learning Web Development.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

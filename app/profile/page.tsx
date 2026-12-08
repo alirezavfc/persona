@@ -3,8 +3,8 @@ import { UnderConstruction } from "@/components/under-construction";
 export default function ProfilePage() {
   return (
     <UnderConstruction
-      title="A little quiet for now."
-      description="Profile are still being designed. When they arrive, they’ll help you to see your profile page."
+      title="Profile Page"
+      description="صفحه‌ی پروفایل هر کاربر که پست‌ها و پاسخ‌هاش رو به‌صورت یک‌جا نمایش می‌ده. همچنین تعداد دنبال‌کننده‌ها مشخصه و کاربر می‌تونه اطلاعات پروفایل خودش رو ویرایش کنه."
     />
   );
 }

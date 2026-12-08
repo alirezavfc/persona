@@ -4,7 +4,9 @@ export default function IntroductionPage() {
   return (
     <main className="flex min-h-screen flex-col px-5 py-6">
       <header className="mx-auto flex w-full max-w-4xl justify-between text-sm">
-        <Link href="/" className="font-semibold">Persona</Link>
+        <Link href="/" className="font-semibold">
+          Persona
+        </Link>
         <span className="text-stone-600">An open-ended learning project</span>
       </header>
       <section className="mx-auto my-auto max-w-xl py-16 text-center">
@@ -17,12 +19,21 @@ export default function IntroductionPage() {
           پرسونا یک پروژه‌ی شخصی و آموزشی برای یادگیری و تمرین توسعه‌ی نرم‌افزار
           هست. هدفم اینه که در طول توسعه‌ی این پروژه، مباحث مختلفی از
           برنامه‌نویسی فرانت‌اند و بک‌اند گرفته تا امنیت و شبکه رو به‌صورت عملی
-          یاد بگیرم. در حال حاضر تمرکزم روی یادگیری Next.js و توسعه‌ی فرانت‌اند
-          است. برای طراحی رابط کاربری این نسخه نیز از ابزارهای هوش مصنوعی کمک
-          گرفته‌ام. این پروژه به‌مرور توسعه پیدا می‌کنه و قابلیت‌های جدیدی بهش
-          اضافه می‌شه.
+          یاد بگیرم.
         </p>
-        <Link href="/home" className="inline-block rounded bg-accent px-4 py-2 text-white hover:bg-accent/90">
+        <p className="my-6 leading-relaxed text-stone-700" dir="rtl">
+          در حال حاضر تمرکزم روی اینه که کاربر در صفحه‌ی{" "}
+          <Link href="/signup" className="text-stone-900 hover:underline">
+            ثبت‌نام
+          </Link>{" "}
+          رمز عبور خودش رو وارد کنه و پس از اعتبارسنجی اطلاعات در فرانت‌اند و
+          بک‌اند و ذخیره‌ی اون‌ها در دیتابیس، Persona ID و Recovery Key خودش رو
+          دریافت کنه.
+        </p>
+        <Link
+          href="/home"
+          className="inline-block rounded bg-accent px-4 py-2 text-white hover:bg-accent/90"
+        >
           Explore Persona
         </Link>
       </section>

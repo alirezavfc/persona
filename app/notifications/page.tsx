@@ -3,8 +3,8 @@ import { UnderConstruction } from "@/components/under-construction";
 export default function NotificationsPage() {
   return (
     <UnderConstruction
-      title="A little quiet for now."
-      description="Notifications are still being designed. When they arrive, they’ll help you stay close to the conversations that matter."
+      title="Notifications Page"
+      description="یک صفحه‌ی ساده برای نمایش اعلان‌ها؛ مثل وقتی کسی پستت رو لایک می‌کنه، بهت پاسخ می‌ده یا دنبالت می‌کنه."
     />
   );
 }
