@@ -75,6 +75,16 @@ export function LoginForm() {
           Sign up
         </Link>
       </p>
+
+      <p className="mx-auto w-full max-w-sm text-center text-sm text-stone-500">
+        Did you forget your Persona ID or Password?{" "}
+        <Link
+          href="/recovery"
+          className="whitespace-nowrap text-stone-900 hover:underline"
+        >
+          Account Recovery
+        </Link>
+      </p>
     </form>
   );
 }
