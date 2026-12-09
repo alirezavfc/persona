@@ -12,16 +12,16 @@ export function UnderConstruction({
   return (
     <section
       dir="rtl"
-      className="grid min-h-96 content-center gap-3 text-center"
+      className="grid min-h-96 content-center gap-5 text-center"
     >
       <h1 className="font-serif text-2xl">{title}</h1>
-      <p className="text-sm text-stone-500">
-        نکنه انتظار داشتی این صفحه آماده باشه؟ 😮
-      </p>
+
       <p className="mx-auto max-w-md text-sm leading-relaxed text-stone-600">
         {description}
       </p>
-
+      <p className="text-sm text-stone-500">
+        نکنه انتظار داشتی این صفحه آماده باشه؟ 😮
+      </p>
       <p className=" max-w-md text-sm text-stone-500 text-center mx-auto">
         این پروژه برای من تمرین و یادگیریه، اصلا قصد اینو ندارم که تو عرض چند
         روز با چند تا ایجنت کامل بسازمش، در حالی که هیچی از تصمیم‌هاش نفهمیدم.

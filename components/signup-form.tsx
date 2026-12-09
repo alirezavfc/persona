@@ -109,8 +109,8 @@ export default function SignupForm() {
           <p className="text-sm text-red-700">
             Your recovery key is the only way to reset your password if you
             forget it. It cannot be recovered or displayed again. If you lose
-            both your password and recovery key, you will permanently lose
-            access to your account.
+            both your password and recovery key, you can say goodbye to your
+            account.
           </p>
         </div>
 
@@ -166,8 +166,8 @@ export default function SignupForm() {
               .filter(
                 (message): message is string => typeof message === "string",
               )
-              .map((message, index) => (
-                <p key={index} className="mt-1 text-xs text-red-600">
+              .map((message) => (
+                <p key={message} className="mt-1 text-xs text-red-600">
                   {message}
                 </p>
               ))}

@@ -23,6 +23,7 @@ export function LoginForm() {
   };
 
   return (
+    // noValidate Disables the browser's built-in validation; React Hook Form and Zod validation remain active.
     <form className="grid gap-4" onSubmit={handleSubmit(onSubmit)} noValidate>
       <div className="grid gap-1">
         <label className="text-sm" htmlFor="personaId">
@@ -33,8 +34,6 @@ export function LoginForm() {
           id="personaId"
           autoComplete="username"
           placeholder="e.g. Persona22"
-          aria-invalid={Boolean(errors.personaId)}
-          aria-describedby={errors.personaId ? "persona-id-error" : undefined}
           {...register("personaId")}
         />
         {errors.personaId && (
@@ -53,8 +52,6 @@ export function LoginForm() {
           type="password"
           autoComplete="current-password"
           placeholder="Your password"
-          aria-invalid={Boolean(errors.password)}
-          aria-describedby={errors.password ? "password-error" : undefined}
           {...register("password")}
         />
         {errors.password && (

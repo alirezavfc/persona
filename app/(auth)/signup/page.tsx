@@ -3,7 +3,7 @@ import SignupForm from "@/components/signup-form";
 
 export default function SignupPage() {
   return (
-    <main className="flex min-h-screen flex-col px-5 py-6">
+    <div className="flex min-h-screen flex-col px-5 py-6">
       <Link
         href="/home"
         className="mx-auto w-full max-w-sm text-sm text-stone-600 hover:text-stone-900 hover:underline"
@@ -22,6 +22,6 @@ export default function SignupPage() {
           Sign in
         </Link>
       </p>
-    </main>
+    </div>
   );
 }
